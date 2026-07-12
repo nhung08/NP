@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thiệp cưới Hoàng Phúc & Cẩm Nhung</title>
+  <meta name="description" content="Thiệp cưới Hoàng Phúc & Cẩm Nhung - 03.08.2026">
+  <style>
+    :root {
+      --green: #12391f;
+      --green-2: #0b2b16;
+      --cream: #fff7ea;
+      --cream-2: #f8eedc;
+      --ink: #13351f;
+      --muted: #6f655a;
+      --gold: #d7b26a;
+      --line: rgba(19, 53, 31, .24);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: #efe6d7;
+      color: var(--ink);
+      font-family: "Times New Roman", Georgia, serif;
+    }
+
+    .page {
+      width: min(100%, 1160px);
+      margin: 0 auto;
+      background: var(--cream);
+      min-height: 100vh;
+      overflow: hidden;
+      box-shadow: 0 0 0 1px rgba(0,0,0,.06), 0 30px 80px rgba(0,0,0,.12);
+    }
+
+    .bar {
+      background: var(--green);
+      color: var(--cream);
+      text-align: center;
+      padding: 25px 18px;
+      font-size: clamp(22px, 3vw, 34px);
+      font-weight: 700;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      text-shadow: 0 2px 0 rgba(0,0,0,.18);
+    }
+
+    .hero {
+      position: relative;
+      min-height: 1090px;
+      padding: 70px 46px 0;
+      text-align: center;
+      background: var(--cream);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: -650px;
+      width: 1120px;
+      height: 1120px;
+      transform: translateX(-50%);
+      border-radius: 50%;
+      background: var(--green-2);
+      box-shadow: inset 0 -20px 0 rgba(255,255,255,.02);
+      z-index: 0;
+    }
+
+    .hero-top {
+      position: relative;
+      z-index: 1;
+      color: var(--cream);
+      display: grid;
+      grid-template-columns: 1fr 180px 1fr;
+      align-items: center;
+      gap: 28px;
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    .welcome {
+      position: relative;
+      z-index: 1;
+      margin-bottom: 36px;
+      color: var(--cream);
+      font-size: 15px;
+      letter-spacing: .55em;
+      text-transform: uppercase;
+    }
+
+    .role {
+      margin: 0 0 12px;
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 18px;
+      font-weight: 600;
+    }
+
+    .short-name {
+      margin: 0;
+      font-size: clamp(23px, 3vw, 31px);
+      font-weight: 700;
+      letter-spacing: .02em;
+      text-transform: uppercase;
+      text-shadow: 1px 1px 0 rgba(215,178,106,.65);
+    }
+
+    .song-hy {
+      font-size: 92px;
+      line-height: 1;
+      color: #d6f0dc;
+      text-shadow: 0 5px 20px rgba(0,0,0,.24);
+    }
+
+    .arc {
+      position: relative;
+      z-index: 2;
+      margin: 96px auto -24px;
+      width: min(560px, 84vw);
+      height: 82px;
+      color: var(--cream);
+      font-size: clamp(24px, 3vw, 32px);
+      letter-spacing: .34em;
+      text-transform: uppercase;
+      transform: rotate(-9deg);
+    }
+
+    .spark {
+      position: absolute;
+      top: 38px;
+      font-size: 38px;
+      color: #d6f0dc;
+    }
+    .spark.left { left: -32px; }
+    .spark.right { right: -32px; }
+
+    .couple-photo {
+      position: relative;
+      z-index: 3;
+      width: min(470px, 78vw);
+      height: 760px;
+      margin: 0 auto;
+      border-radius: 50% 50% 0 0 / 25% 25% 0 0;
+      background-image: url("https://cdn.chungdoi.com/uploads/1643930d-e74a-4dff-83ea-ac87aff13fdd.jpg");
+      background-size: cover;
+      background-position: center top;
+      box-shadow: 0 18px 60px rgba(0,0,0,.12);
+    }
+
+    .announce {
+      padding: 0 22px 0;
+      background: var(--cream);
+      text-align: center;
+    }
+
+    .parents {
+      display: grid;
+      grid-template-columns: 1fr 1px 1fr;
+      gap: 46px;
+      max-width: 850px;
+      margin: 0 auto 46px;
+      align-items: center;
+      color: var(--ink);
+    }
+
+    .divider { width: 1px; height: 76px; background: var(--ink); opacity: .85; }
+    .parents .label { margin: 0 0 14px; font-size: 18px; color: var(--muted); font-family: "Times New Roman", Georgia, serif; letter-spacing: 0; }
+    .parents .name { margin: 7px 0; font-weight: 700; font-size: 21px; font-family: "Times New Roman", Georgia, serif; letter-spacing: 0; word-spacing: 0; font-variant-ligatures: normal; }
+    .parents .addr { margin: 18px 0 0; color: var(--muted); font-size: 16px; font-family: "Times New Roman", Georgia, serif; letter-spacing: 0; word-spacing: 0; }
+
+    .notice {
+      margin: 0 auto 34px;
+      font-size: clamp(23px, 3.4vw, 30px);
+      line-height: 1.55;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+    }
+
+    .full-name {
+      margin: 18px auto;
+      font-size: clamp(54px, 9vw, 82px);
+      font-weight: 400;
+      line-height: 1;
+      letter-spacing: -.04em;
+    }
+
+    .rank {
+      margin: 28px 0 36px;
+      font-size: 16px;
+      letter-spacing: .38em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .amp {
+      font-size: 42px;
+      margin: 8px 0 28px;
+      color: var(--muted);
+    }
+
+    .gallery-wrap { padding-top: 0; }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(180px, 250px));
+      justify-content: center;
+      gap: 14px;
+      padding: 14px 18px 14px;
+      background: var(--cream);
+    }
+
+    .thumb {
+      height: 195px;
+      border-radius: 7px;
+      background-size: cover;
+      background-position: center top;
+      box-shadow: 0 4px 14px rgba(0,0,0,.08);
+    }
+    .thumb.one { background-image: url("https://cdn.chungdoi.com/uploads/5f93bab4-48da-4819-8fc6-8c51ed5c0eba.jpg"); }
+    .thumb.two { background-image: url("https://cdn.chungdoi.com/uploads/9b744a9e-dacd-49b8-bff2-68276f7fe009.jpg"); background-position: center 12%; }
+
+    .party {
+      text-align: center;
+      padding: 0 18px 46px;
+      background: var(--cream);
+    }
+
+    .party-intro {
+      margin: 28px 0 16px;
+      font-size: 17px;
+      text-transform: uppercase;
+      letter-spacing: .04em;
+    }
+
+    .time {
+      font-weight: 700;
+      font-size: 22px;
+      margin: 12px 0 30px;
+    }
+
+    .date-row {
+      display: inline-grid;
+      grid-template-columns: auto auto auto;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 22px;
+      color: var(--muted);
+      text-transform: uppercase;
+      font-size: 15px;
+    }
+
+    .date-row .day {
+      font-size: 34px;
+      color: var(--ink);
+      padding: 0 16px;
+      border-left: 1px solid var(--line);
+      border-right: 1px solid var(--line);
+    }
+
+    .year { margin: 0 0 10px; font-size: 20px; color: var(--muted); }
+    .lunar { margin: 0 0 22px; font-size: 13px; color: var(--muted); }
+
+    .count-title {
+      margin: 0 0 12px;
+      font-size: 17px;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      color: var(--muted);
+    }
+
+    .countdown {
+      margin: 0 auto 12px;
+      font-weight: 700;
+      font-size: 17px;
+      color: var(--muted);
+    }
+
+    .calendar {
+      width: min(300px, 92vw);
+      margin: 0 auto 24px;
+      border: 1px solid rgba(19,53,31,.28);
+      border-radius: 7px;
+      overflow: hidden;
+      color: var(--ink);
+      background: rgba(255,255,255,.18);
+    }
+
+    .cal-title { padding: 11px; border-bottom: 1px solid rgba(19,53,31,.22); font-weight: 700; }
+    .week, .days { display: grid; grid-template-columns: repeat(7, 1fr); }
+    .week div { padding: 9px 0; font-size: 11px; color: var(--muted); border-bottom: 1px solid rgba(19,53,31,.22); }
+    .days div { min-height: 31px; display: grid; place-items: center; font-size: 12px; }
+    .days .active { position: relative; color: #fff; font-weight: 700; }
+    .days .active::before {
+      content: "";
+      position: absolute;
+      width: 24px;
+      height: 22px;
+      background: var(--green);
+      border-radius: 55% 55% 48% 48%;
+      transform: rotate(-25deg);
+      z-index: 0;
+    }
+    .days .active span { position: relative; z-index: 1; }
+
+    .calendar-link { color: var(--muted); font-size: 14px; text-decoration: underline; }
+
+    .closing-note { margin: 42px auto 18px; max-width: 720px; color: var(--ink); font-size: 17px; line-height: 1.8; }
+
+    .brand-note { margin: 28px auto 0; color: rgba(19,53,31,.34); font-size: 11px; }
+
+    .rsvp {
+      display: inline-block;
+      margin-top: 32px;
+      padding: 12px 24px;
+      border-radius: 8px;
+      background: var(--green);
+      color: var(--cream);
+      text-decoration: none;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      box-shadow: 0 10px 22px rgba(19,53,31,.18);
+    }
+
+    @media (max-width: 760px) {
+      .page { width: 100%; }
+      .hero { min-height: 780px; padding: 50px 18px 0; }
+      .hero::before { width: 760px; height: 760px; top: -450px; }
+      .welcome { font-size: 11px; letter-spacing: .32em; margin-bottom: 26px; }
+      .hero-top { grid-template-columns: 1fr 82px 1fr; gap: 8px; }
+      .role { font-size: 14px; }
+      .short-name { font-size: 18px; }
+      .song-hy { font-size: 58px; }
+      .arc { margin-top: 72px; font-size: 21px; letter-spacing: .22em; }
+      .couple-photo { height: 510px; width: min(360px, 84vw); }
+      .parents { grid-template-columns: 1fr; gap: 22px; }
+      .divider { width: 64px; height: 1px; margin: 0 auto; }
+      .full-name { font-size: clamp(44px, 14vw, 62px); }
+      .gallery { grid-template-columns: repeat(2, minmax(130px, 1fr)); }
+      .thumb { height: 160px; }
+      .bar { padding: 20px 14px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <div class="welcome">Welcome to our wedding</div>
+      <div class="hero-top">
+        <div>
+          <p class="role">Chú Rể</p>
+          <p class="short-name">Hoàng Phúc</p>
+        </div>
+        <div class="song-hy">囍</div>
+        <div>
+          <p class="role">Quý Nữ</p>
+          <p class="short-name">Cẩm Nhung</p>
+        </div>
+      </div>
+      <div class="arc"><span class="spark left">✦</span>Love never fails<span class="spark right">✦</span></div>
+      <div class="couple-photo" aria-label="Ảnh cưới Hoàng Phúc và Cẩm Nhung"></div>
+    </section>
+
+    <section class="announce">
+      <div class="bar">Thông Tin Lễ Cưới</div>
+      <div style="height:34px"></div>
+      <div class="parents">
+        <div>
+          <p class="label">Ông Bà</p>
+          <p class="name">Nguyễn Hoàng Nam</p>
+          <p class="name">Nguyễn Thị Thắm</p>
+          <p class="addr">Tân Hựu - Tân Nhuận Đông - Đồng Tháp</p>
+        </div>
+        <div class="divider"></div>
+        <div>
+          <p class="label">Ông Bà</p>
+          <p class="name">Từ Văn Bằng</p>
+          <p class="name">Huỳnh Thị Nhiều</p>
+          <p class="addr">Bình Hòa - Mỹ Hiệp - Cao Lãnh - Đồng Tháp</p>
+        </div>
+      </div>
+
+      <p class="notice">Trân trọng báo tin<br>Lễ thành hôn của con chúng tôi</p>
+      <h1 class="full-name">Nguyễn Hoàng Phúc</h1>
+      <div class="rank">Trưởng Nam</div>
+      <div class="amp">&</div>
+      <h1 class="full-name">Từ Thị Cẩm Nhung</h1>
+      <div class="rank">Quý Nữ</div>
+    </section>
+
+    <section class="gallery-wrap">
+      <div class="bar">Album Ảnh Cưới</div>
+      <div class="gallery">
+        <div class="thumb one"></div>
+        <div class="thumb two"></div>
+      </div>
+    </section>
+
+    <section class="party">
+      <div class="bar">Thông Tin Tiệc Cưới</div>
+      <p class="party-intro">Tiệc cưới sẽ diễn ra vào lúc:</p>
+      <div class="time">13:00</div>
+      <div class="date-row"><span>Thứ Hai</span><span class="day">03</span><span>Tháng 08</span></div>
+      <p class="year">2026</p>
+      <p class="lunar">(Tức ngày 21/06 năm Bính Ngọ)</p>
+      <p class="count-title">Cùng đếm ngược</p>
+      <div class="countdown" id="countdown">Đang tính ngày...</div>
+      <div class="calendar">
+        <div class="cal-title">Tháng 8 / 2026</div>
+        <div class="week"><div>T2</div><div>T3</div><div>T4</div><div>T5</div><div>T6</div><div>T7</div><div>CN</div></div>
+        <div class="days">
+          <div></div><div></div><div></div><div></div><div></div><div>1</div><div>2</div>
+          <div class="active"><span>3</span></div><div>4</div><div>5</div><div>6</div><div>7</div><div>8</div><div>9</div>
+          <div>10</div><div>11</div><div>12</div><div>13</div><div>14</div><div>15</div><div>16</div>
+          <div>17</div><div>18</div><div>19</div><div>20</div><div>21</div><div>22</div><div>23</div>
+          <div>24</div><div>25</div><div>26</div><div>27</div><div>28</div><div>29</div><div>30</div>
+          <div>31</div><div></div><div></div><div></div><div></div><div></div><div></div>
+        </div>
+      </div>
+      <a class="calendar-link" href="#">Thêm vào lịch</a><br>
+      <a class="rsvp" href="#">Xác nhận tham dự</a>
+      <p class="closing-note">Sự hiện diện của quý khách là niềm vinh hạnh của gia đình chúng tôi!</p>
+      <p class="brand-note">♡ chungdoi.com</p>
+    </section>
+  </main>
+
+  <script>
+    const target = new Date('2026-08-03T13:00:00+07:00').getTime();
+    const el = document.getElementById('countdown');
+    function tick() {
+      const diff = Math.max(0, target - Date.now());
+      const d = Math.floor(diff / 86400000);
+      const h = Math.floor(diff / 3600000) % 24;
+      const m = Math.floor(diff / 60000) % 60;
+      const s = Math.floor(diff / 1000) % 60;
+      el.textContent = d + ' ngày ' + h + ' giờ ' + m + ' phút ' + s + ' giây';
+    }
+    tick();
+    setInterval(tick, 1000);
+  </script>
+</body>
+</html>
